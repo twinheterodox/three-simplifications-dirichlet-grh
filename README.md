@@ -1,5 +1,7 @@
 # Three simplifications in the Alpöge–Claude argument for Dirichlet GRH
 
+The maintained edition is in [riemann-hypothesis/three-simplifications-dirichlet-grh](https://github.com/twinheterodox/riemann-hypothesis/tree/main/three-simplifications-dirichlet-grh). [Read the paper](https://github.com/twinheterodox/riemann-hypothesis/blob/main/three-simplifications-dirichlet-grh/output/pdf/three-simplifications-dirichlet-grh.pdf) or open the collection for its source and verification files.
+
 twinheterodox · 21 November 2026
 
 [Read the ten-page paper](output/pdf/three-simplifications-dirichlet-grh.pdf)
